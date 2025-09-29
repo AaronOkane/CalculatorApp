@@ -4,13 +4,13 @@ Console.WriteLine("Hello, World!");
 Console.WriteLine("First number");
 
 //This is a string
-int firstNumber = Convert.ToInt32(Console.ReadLine());
+double firstNumber = Convert.ToDouble(Console.ReadLine());
 
 Console.WriteLine("Second Number");
-int secondNumber = Convert.ToInt32(Console.ReadLine());
+double secondNumber = Convert.ToDouble(Console.ReadLine());
 
 
-int result = firstNumber + secondNumber;
+double result = firstNumber + secondNumber;
 
 Console.WriteLine("The addition of both numbers is {0}",result);
 Console.ReadKey();
